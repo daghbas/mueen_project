@@ -1,0 +1,371 @@
+{% extends "base.html" %}
+
+{% block title %}تقييم الشخصية - Mueen{% endblock %}
+
+{% block content %}
+<div class="container py-4">
+    <!-- Assessment Header -->
+    <div class="row mb-4">
+        <div class="col-12">
+            <div class="card bg-light border-0">
+                <div class="card-body text-center py-4">
+                    <i class="fas fa-user-circle fa-3x text-success mb-3"></i>
+                    <h1 class="display-6 fw-bold text-success mb-3">تقييم الشخصية</h1>
+                    <p class="lead text-muted mb-0">
+                        اكتشف سمات شخصيتك باستخدام نموذج الخمسة الكبار (Big Five)
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Progress Section -->
+    <div class="row mb-4">
+        <div class="col-12">
+            <div class="card">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <h5 class="card-title mb-0">تقدم التقييم</h5>
+                        <span class="badge bg-success" id="progressText">0/0</span>
+                    </div>
+                    <div id="progressContainer">
+                        <!-- Progress will be populated by JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Alert Container -->
+    <div id="alert-container"></div>
+
+    <!-- Question Container -->
+    <div id="questionContainer" class="mb-4">
+        <!-- Questions will be populated by JavaScript -->
+        <div class="text-center py-5">
+            <div class="spinner-border text-success" role="status">
+                <span class="visually-hidden">جاري تحميل الأسئلة...</span>
+            </div>
+            <p class="mt-3 text-muted">جاري تحميل الأسئلة...</p>
+        </div>
+    </div>
+
+    <!-- Navigation Buttons -->
+    <div class="row">
+        <div class="col-12">
+            <div class="d-flex justify-content-between">
+                <button id="prevBtn" class="btn btn-outline-success" disabled>
+                    <i class="fas fa-arrow-right me-2"></i>
+                    السابق
+                </button>
+                
+                <div>
+                    <button id="nextBtn" class="btn btn-success" disabled>
+                        التالي
+                        <i class="fas fa-arrow-left ms-2"></i>
+                    </button>
+                    
+                    <button id="submitBtn" class="btn btn-warning" style="display: none;" disabled>
+                        <i class="fas fa-paper-plane me-2"></i>
+                        تقديم التقييم
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Personality Traits Info -->
+    <div class="row mt-5">
+        <div class="col-12">
+            <div class="card">
+                <div class="card-header bg-success text-white">
+                    <h5 class="mb-0">
+                        <i class="fas fa-info-circle me-2"></i>
+                        عن نموذج الخمسة الكبار للشخصية
+                    </h5>
+                </div>
+                <div class="card-body">
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <div class="d-flex align-items-start">
+                                <i class="fas fa-lightbulb text-warning me-3 mt-1"></i>
+                                <div>
+                                    <h6 class="text-warning mb-2">الانفتاح على التجارب</h6>
+                                    <p class="small text-muted mb-0">مدى انفتاحك على الأفكار الجديدة والخبرات المتنوعة والإبداع</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="d-flex align-items-start">
+                                <i class="fas fa-tasks text-primary me-3 mt-1"></i>
+                                <div>
+                                    <h6 class="text-primary mb-2">الضمير والانضباط</h6>
+                                    <p class="small text-muted mb-0">مدى تنظيمك ومسؤوليتك وموثوقيتك في أداء المهام</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="d-flex align-items-start">
+                                <i class="fas fa-users text-info me-3 mt-1"></i>
+                                <div>
+                                    <h6 class="text-info mb-2">الانبساط</h6>
+                                    <p class="small text-muted mb-0">مدى اجتماعيتك وطاقتك وحبك للتفاعل مع الآخرين</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="d-flex align-items-start">
+                                <i class="fas fa-handshake text-success me-3 mt-1"></i>
+                                <div>
+                                    <h6 class="text-success mb-2">المقبولية</h6>
+                                    <p class="small text-muted mb-0">مدى تعاونك وثقتك بالآخرين وتعاطفك معهم</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="d-flex align-items-start">
+                                <i class="fas fa-brain text-danger me-3 mt-1"></i>
+                                <div>
+                                    <h6 class="text-danger mb-2">العصابية</h6>
+                                    <p class="small text-muted mb-0">مدى حساسيتك العاطفية واستقرارك النفسي</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Assessment Instructions -->
+    <div class="row mt-4">
+        <div class="col-12">
+            <div class="card bg-light">
+                <div class="card-body">
+                    <h6 class="card-title text-success">
+                        <i class="fas fa-graduation-cap me-2"></i>
+                        تعليمات التقييم
+                    </h6>
+                    <ul class="list-unstyled mb-0">
+                        <li><i class="fas fa-check text-success me-2"></i>أجب بصدق بناءً على ما ينطبق عليك فعلاً</li>
+                        <li><i class="fas fa-check text-success me-2"></i>لا تفكر كثيراً في الإجابة - اختر أول ما يخطر ببالك</li>
+                        <li><i class="fas fa-check text-success me-2"></i>استخدم المقيام من 1 (أختلف بشدة) إلى 5 (أوافق بشدة)</li>
+                        <li><i class="fas fa-check text-success me-2"></i>سيستغرق التقييم حوالي 10 دقائق</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_css %}
+<style>
+.assessment-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.question-card {
+    background: white;
+    border-radius: 15px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-left: 5px solid var(--success-color);
+    box-shadow: 0 0.15rem 1.75rem 0 rgba(58, 59, 69, 0.15);
+}
+
+.question-title {
+    color: #2c3e50;
+    font-weight: 600;
+    font-size: 1.2rem;
+}
+
+.likert-scale {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.5rem;
+    margin-top: 2rem;
+}
+
+.likert-option {
+    flex: 1;
+    text-align: center;
+    padding: 1.5rem 0.5rem;
+    border: 2px solid #e9ecef;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background: #f8f9fc;
+}
+
+.likert-option:hover {
+    border-color: var(--success-color);
+    background: #e8f5e8;
+    transform: translateY(-2px);
+}
+
+.likert-option.selected {
+    background: var(--success-color);
+    color: white;
+    border-color: var(--success-color);
+    transform: scale(1.02);
+}
+
+.likert-number {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+.likert-text {
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.trait-info-card {
+    border-left: 4px solid;
+    transition: all 0.3s ease;
+}
+
+.trait-info-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0.25rem 1rem rgba(0, 0, 0, 0.15);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .question-card {
+        padding: 1.5rem;
+    }
+    
+    .likert-scale {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .likert-option {
+        padding: 1rem;
+    }
+    
+    .likert-number {
+        font-size: 1.25rem;
+    }
+}
+
+/* Animation */
+.fade-in-up {
+    animation: fadeInUp 0.6s ease;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Personality trait colors */
+.trait-openness { border-left-color: #ffc107; }
+.trait-conscientiousness { border-left-color: #007bff; }
+.trait-extraversion { border-left-color: #17a2b8; }
+.trait-agreeableness { border-left-color: #28a745; }
+.trait-neuroticism { border-left-color: #dc3545; }
+</style>
+{% endblock %}
+
+{% block extra_js %}
+<script src="{{ url_for('static', filename='js/quiz.js') }}"></script>
+<script>
+// Personality assessment specific functionality
+document.addEventListener('DOMContentLoaded', function() {
+    // Update progress text
+    function updateProgressText(current, total) {
+        const progressText = document.getElementById('progressText');
+        if (progressText) {
+            progressText.textContent = `${current}/${total}`;
+        }
+    }
+
+    // Custom progress update for personality assessment
+    const originalUpdateProgress = Mueen.updateProgress;
+    Mueen.updateProgress = function(current, total, containerId) {
+        originalUpdateProgress(current, total, containerId);
+        updateProgressText(current, total);
+    };
+
+    // Add trait highlighting based on current question
+    function highlightCurrentTrait() {
+        if (!window.personalityQuiz) return;
+        
+        const currentQuestion = window.personalityQuiz.questions[window.personalityQuiz.currentQuestionIndex];
+        if (!currentQuestion || !currentQuestion.trait) return;
+
+        // Remove all highlights
+        document.querySelectorAll('.trait-info-card').forEach(card => {
+            card.style.opacity = '0.6';
+            card.style.transform = 'scale(0.98)';
+        });
+
+        // Highlight current trait
+        const traitCard = document.querySelector(`.trait-${currentQuestion.trait}`);
+        if (traitCard) {
+            traitCard.style.opacity = '1';
+            traitCard.style.transform = 'scale(1)';
+            traitCard.style.boxShadow = '0 0.25rem 1rem rgba(0, 0, 0, 0.15)';
+        }
+    }
+
+    // Keyboard navigation for personality assessment
+    document.addEventListener('keydown', function(e) {
+        if (e.key >= '1' && e.key <= '5' && window.personalityQuiz) {
+            const currentQuestion = window.personalityQuiz.questions[window.personalityQuiz.currentQuestionIndex];
+            if (currentQuestion && currentQuestion.type === 'likert') {
+                const options = document.querySelectorAll('.likert-option');
+                const optionIndex = parseInt(e.key) - 1;
+                if (options[optionIndex]) {
+                    options[optionIndex].click();
+                }
+            }
+        }
+
+        // Arrow key navigation
+        if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+            e.preventDefault();
+            
+            if (e.key === 'ArrowRight' && window.personalityQuiz) {
+                const prevBtn = document.getElementById('prevBtn');
+                if (!prevBtn.disabled && window.personalityQuiz.currentQuestionIndex > 0) {
+                    window.personalityQuiz.previousQuestion();
+                    setTimeout(highlightCurrentTrait, 100);
+                }
+            } else if (e.key === 'ArrowLeft' && window.personalityQuiz) {
+                const nextBtn = document.getElementById('nextBtn');
+                if (!nextBtn.disabled && window.personalityQuiz.currentQuestionIndex < window.personalityQuiz.questions.length - 1) {
+                    window.personalityQuiz.nextQuestion();
+                    setTimeout(highlightCurrentTrait, 100);
+                }
+            }
+        }
+    });
+
+    // Observe question changes to update trait highlighting
+    const observer = new MutationObserver(function(mutations) {
+        mutations.forEach(function(mutation) {
+            if (mutation.type === 'childList') {
+                setTimeout(highlightCurrentTrait, 100);
+            }
+        });
+    });
+
+    const questionContainer = document.getElementById('questionContainer');
+    if (questionContainer) {
+        observer.observe(questionContainer, { childList: true });
+    }
+});
+</script>
+{% endblock %}

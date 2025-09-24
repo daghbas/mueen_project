@@ -1,0 +1,480 @@
+{% extends "base.html" %}
+
+{% block title %}التوصيات المهنية - Mueen{% endblock %}
+
+{% block content %}
+<div class="container py-4">
+    <!-- Recommendations Header -->
+    <div class="row mb-4">
+        <div class="col-12">
+            <div class="card bg-light border-0">
+                <div class="card-body text-center py-4">
+                    <i class="fas fa-bullseye fa-3x text-info mb-3"></i>
+                    <h1 class="display-6 fw-bold text-info mb-3">التوصيات المهنية</h1>
+                    <p class="lead text-muted mb-0">
+                        بناءً على تحليل شخصيتك واهتماماتك وأسلوب تعلمك
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Alert Container -->
+    <div id="alert-container"></div>
+
+    <!-- Loading State -->
+    <div id="loadingState" class="text-center py-5">
+        <div class="spinner-border text-info" role="status">
+            <span class="visually-hidden">جاري تحليل بياناتك...</span>
+        </div>
+        <p class="mt-3 text-muted">جاري تحليل بياناتك وإنتاج التوصيات...</p>
+    </div>
+
+    <!-- Recommendations Content -->
+    <div id="recommendationsContent" style="display: none;">
+        <!-- User Profile Summary -->
+        <div class="row mb-4" id="profileSummary">
+            <!-- Will be populated by JavaScript -->
+        </div>
+
+        <!-- Top Recommendations -->
+        <div class="row mb-4">
+            <div class="col-12">
+                <div class="card">
+                    <div class="card-header bg-info text-white">
+                        <h5 class="mb-0">
+                            <i class="fas fa-trophy me-2"></i>
+                            أفضل المهن المناسبة لك
+                        </h5>
+                    </div>
+                    <div class="card-body">
+                        <div id="topCareersList" class="row">
+                            <!-- Will be populated by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Detailed Analysis -->
+        <div class="row mb-4">
+            <div class="col-12">
+                <div class="card">
+                    <div class="card-header bg-primary text-white">
+                        <h5 class="mb-0">
+                            <i class="fas fa-chart-bar me-2"></i>
+                            التحليل التفصيلي
+                        </h5>
+                    </div>
+                    <div class="card-body">
+                        <div id="detailedAnalysis">
+                            <!-- Will be populated by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- All Careers -->
+        <div class="row">
+            <div class="col-12">
+                <div class="card">
+                    <div class="card-header bg-success text-white">
+                        <h5 class="mb-0">
+                            <i class="fas fa-list me-2"></i>
+                            جميع المهن المتاحة
+                        </h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="row" id="allCareersList">
+                            <!-- Will be populated by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- No Assessments Warning -->
+    <div id="noAssessmentsWarning" class="text-center py-5" style="display: none;">
+        <div class="card bg-warning text-white">
+            <div class="card-body py-5">
+                <i class="fas fa-exclamation-triangle fa-3x mb-3"></i>
+                <h4 class="mb-3">لم تكمل التقييمات المطلوبة</h4>
+                <p class="mb-4">يجب إكمال اختبارات أسلوب التعلم والشخصية والاهتمامات أولاً</p>
+                <div class="d-grid gap-2 d-md-flex justify-content-md-center">
+                    <a href="{{ url_for('learning_quiz_page') }}" class="btn btn-light btn-lg">
+                        <i class="fas fa-brain me-2"></i>
+                        اختبار أسلوب التعلم
+                    </a>
+                    <a href="{{ url_for('personality_test_page') }}" class="btn btn-light btn-lg">
+                        <i class="fas fa-user-circle me-2"></i>
+                        تقييم الشخصية
+                    </a>
+                    <a href="{{ url_for('interests_page') }}" class="btn btn-light btn-lg">
+                        <i class="fas fa-heart me-2"></i>
+                        تقييم الاهتمامات
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Action Buttons -->
+    <div class="row mt-4" id="actionButtons" style="display: none;">
+        <div class="col-12 text-center">
+            <div class="d-grid gap-2 d-md-flex justify-content-md-center">
+                <button id="regenerateBtn" class="btn btn-info btn-lg">
+                    <i class="fas fa-sync-alt me-2"></i>
+                    إعادة توليد التوصيات
+                </button>
+                <a href="{{ url_for('study_tips_page') }}" class="btn btn-success btn-lg">
+                    <i class="fas fa-lightbulb me-2"></i>
+                    نصائح الدراسة المخصصة
+                </a>
+                <a href="{{ url_for('dashboard') }}" class="btn btn-primary btn-lg">
+                    <i class="fas fa-tachometer-alt me-2"></i>
+                    العودة للوحة التحكم
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_css %}
+<style>
+.recommendations-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.career-card {
+    border-left: 5px solid;
+    transition: all 0.3s ease;
+    margin-bottom: 1.5rem;
+}
+
+.career-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0.5rem 2rem rgba(0, 0, 0, 0.15);
+}
+
+.career-score {
+    font-size: 2rem;
+    font-weight: bold;
+    text-align: center;
+}
+
+.compatibility-badge {
+    font-size: 0.9rem;
+    padding: 0.5rem 1rem;
+}
+
+.skill-badge {
+    margin: 0.25rem;
+    font-size: 0.8rem;
+}
+
+.profile-summary-card {
+    border: none;
+    border-radius: 15px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+.analysis-content {
+    line-height: 1.8;
+    font-size: 1.1rem;
+}
+
+.analysis-content h4 {
+    color: #2c3e50;
+    border-bottom: 2px solid #e9ecef;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.analysis-content ul {
+    padding-left: 1.5rem;
+}
+
+.analysis-content li {
+    margin-bottom: 0.5rem;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .career-score {
+        font-size: 1.5rem;
+    }
+    
+    .career-card {
+        margin-bottom: 1rem;
+    }
+}
+
+/* Animation */
+.fade-in {
+    animation: fadeIn 0.8s ease;
+}
+
+.slide-in-up {
+    animation: slideInUp 0.6s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Compatibility score colors */
+.score-excellent { color: #28a745; border-left-color: #28a745; }
+.score-very-good { color: #20c997; border-left-color: #20c997; }
+.score-good { color: #17a2b8; border-left-color: #17a2b8; }
+.score-fair { color: #ffc107; border-left-color: #ffc107; }
+.score-poor { color: #fd7e14; border-left-color: #fd7e14; }
+</style>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+class CareerRecommendationsManager {
+    constructor() {
+        this.recommendations = null;
+        this.isLoading = false;
+    }
+
+    async loadRecommendations() {
+        this.showLoading();
+        
+        try {
+            const response = await Mueen.apiRequest('/api/career/generate-recommendations', {
+                method: 'POST'
+            });
+
+            this.recommendations = response;
+            this.displayRecommendations();
+            
+        } catch (error) {
+            if (error.message.includes('يرجى إكمال التقييمات المطلوبة')) {
+                this.showNoAssessmentsWarning();
+            } else {
+                console.error('Error loading recommendations:', error);
+                Mueen.showAlert('حدث خطأ في تحميل التوصيات', 'danger');
+            }
+        } finally {
+            this.hideLoading();
+        }
+    }
+
+    showLoading() {
+        this.isLoading = true;
+        document.getElementById('loadingState').style.display = 'block';
+        document.getElementById('recommendationsContent').style.display = 'none';
+        document.getElementById('noAssessmentsWarning').style.display = 'none';
+        document.getElementById('actionButtons').style.display = 'none';
+    }
+
+    hideLoading() {
+        this.isLoading = false;
+        document.getElementById('loadingState').style.display = 'none';
+    }
+
+    showNoAssessmentsWarning() {
+        document.getElementById('noAssessmentsWarning').style.display = 'block';
+        document.getElementById('actionButtons').style.display = 'block';
+    }
+
+    displayRecommendations() {
+        if (!this.recommendations) return;
+
+        this.displayProfileSummary();
+        this.displayTopCareers();
+        this.displayDetailedAnalysis();
+        this.displayAllCareers();
+
+        document.getElementById('recommendationsContent').style.display = 'block';
+        document.getElementById('actionButtons').style.display = 'block';
+
+        // Add animations
+        setTimeout(() => {
+            document.getElementById('recommendationsContent').classList.add('fade-in');
+        }, 100);
+    }
+
+    displayProfileSummary() {
+        const profileSummary = document.getElementById('profileSummary');
+        if (!profileSummary || !this.recommendations.user_profile_summary) return;
+
+        const summary = this.recommendations.user_profile_summary;
+        
+        profileSummary.innerHTML = `
+            <div class="col-12">
+                <div class="card profile-summary-card">
+                    <div class="card-body text-center py-4">
+                        <h4 class="text-white mb-4">ملخص ملفك الشخصي</h4>
+                        <div class="row">
+                            <div class="col-md-4">
+                                <i class="fas fa-brain fa-2x mb-2"></i>
+                                <h5>أسلوب التعلم</h5>
+                                <p class="mb-0">${summary.dominant_learning_style || 'غير محدد'}</p>
+                            </div>
+                            <div class="col-md-4">
+                                <i class="fas fa-user-circle fa-2x mb-2"></i>
+                                <h5>ملخص الشخصية</h5>
+                                <p class="mb-0">${summary.personality_summary || 'غير محدد'}</p>
+                            </div>
+                            <div class="col-md-4">
+                                <i class="fas fa-heart fa-2x mb-2"></i>
+                                <h5>الاهتمامات الرئيسية</h5>
+                                <p class="mb-0">${summary.interests_summary || 'غير محددة'}</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        `;
+    }
+
+    displayTopCareers() {
+        const topCareersList = document.getElementById('topCareersList');
+        if (!topCareersList || !this.recommendations.career_matches) return;
+
+        let careersHTML = '';
+        
+        this.recommendations.career_matches.forEach((career, index) => {
+            const scoreClass = this.getScoreClass(career.score);
+            
+            careersHTML += `
+                <div class="col-lg-6 mb-4">
+                    <div class="card career-card h-100 ${scoreClass} slide-in-up" style="animation-delay: ${index * 0.1}s">
+                        <div class="card-body">
+                            <div class="row align-items-center">
+                                <div class="col-3 text-center">
+                                    <div class="career-score ${scoreClass}">${career.score}%</div>
+                                    <small class="text-muted">درجة التوافق</small>
+                                </div>
+                                <div class="col-9">
+                                    <h5 class="card-title">${career.name}</h5>
+                                    <p class="card-text text-muted">${career.description}</p>
+                                    <div class="mb-2">
+                                        ${career.skills.map(skill => `
+                                            <span class="badge bg-light text-dark skill-badge">${skill}</span>
+                                        `).join('')}
+                                    </div>
+                                    <button class="btn btn-outline-primary btn-sm" onclick="showCareerDetails('${career.career_id}')">
+                                        <i class="fas fa-info-circle me-1"></i>
+                                        التفاصيل
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+        });
+
+        topCareersList.innerHTML = careersHTML;
+    }
+
+    displayDetailedAnalysis() {
+        const detailedAnalysis = document.getElementById('detailedAnalysis');
+        if (!detailedAnalysis || !this.recommendations.detailed_analysis) return;
+
+        detailedAnalysis.innerHTML = `
+            <div class="analysis-content">
+                ${this.recommendations.detailed_analysis}
+            </div>
+        `;
+    }
+
+    async displayAllCareers() {
+        const allCareersList = document.getElementById('allCareersList');
+        if (!allCareersList) return;
+
+        try {
+            const response = await Mueen.apiRequest('/api/career/all-careers');
+            let careersHTML = '';
+
+            response.careers.forEach(career => {
+                careersHTML += `
+                    <div class="col-md-6 col-lg-4 mb-3">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h6 class="card-title">${career.name}</h6>
+                                <p class="card-text small text-muted">${career.description}</p>
+                                <div class="mt-auto">
+                                    ${career.skills.slice(0, 3).map(skill => `
+                                        <span class="badge bg-light text-dark skill-badge">${skill}</span>
+                                    `).join('')}
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            });
+
+            allCareersList.innerHTML = careersHTML;
+        } catch (error) {
+            console.error('Error loading all careers:', error);
+        }
+    }
+
+    getScoreClass(score) {
+        if (score >= 90) return 'score-excellent';
+        if (score >= 80) return 'score-very-good';
+        if (score >= 70) return 'score-good';
+        if (score >= 60) return 'score-fair';
+        return 'score-poor';
+    }
+
+    async regenerateRecommendations() {
+        if (this.isLoading) return;
+        await this.loadRecommendations();
+    }
+}
+
+// Global instance
+window.careerManager = new CareerRecommendationsManager();
+
+// Career details modal function
+async function showCareerDetails(careerId) {
+    try {
+        const response = await Mueen.apiRequest(`/api/career/career-details/${careerId}`);
+        // Implement career details modal here
+        alert(`تفاصيل المهنة: ${response.career_details.name}\n\n${response.career_details.detailed_description}`);
+    } catch (error) {
+        console.error('Error loading career details:', error);
+    }
+}
+
+// Initialize on page load
+document.addEventListener('DOMContentLoaded', function() {
+    window.careerManager.loadRecommendations();
+
+    // Setup event listeners
+    const regenerateBtn = document.getElementById('regenerateBtn');
+    if (regenerateBtn) {
+        regenerateBtn.addEventListener('click', function() {
+            window.careerManager.regenerateRecommendations();
+        });
+    }
+});
+</script>
+{% endblock %}

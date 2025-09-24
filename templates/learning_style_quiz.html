@@ -1,0 +1,279 @@
+{% extends "base.html" %}
+
+{% block title %}اختبار أسلوب التعلم - Mueen{% endblock %}
+
+{% block content %}
+<div class="container py-4">
+    <!-- Quiz Header -->
+    <div class="row mb-4">
+        <div class="col-12">
+            <div class="card bg-light border-0">
+                <div class="card-body text-center py-4">
+                    <i class="fas fa-brain fa-3x text-primary mb-3"></i>
+                    <h1 class="display-6 fw-bold text-primary mb-3">اختبار أسلوب التعلم</h1>
+                    <p class="lead text-muted mb-0">
+                        اكتشف أسلوب التعلم الأنسب لك من خلال هذا الاختبار العلمي المتقدم
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Progress Section -->
+    <div class="row mb-4">
+        <div class="col-12">
+            <div class="card">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <h5 class="card-title mb-0">تقدم الاختبار</h5>
+                        <span class="badge bg-primary" id="progressText">0/0</span>
+                    </div>
+                    <div id="progressContainer">
+                        <!-- Progress will be populated by JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Alert Container -->
+    <div id="alert-container"></div>
+
+    <!-- Question Container -->
+    <div id="questionContainer" class="mb-4">
+        <!-- Questions will be populated by JavaScript -->
+        <div class="text-center py-5">
+            <div class="spinner-border text-primary" role="status">
+                <span class="visually-hidden">جاري تحميل الأسئلة...</span>
+            </div>
+            <p class="mt-3 text-muted">جاري تحميل الأسئلة...</p>
+        </div>
+    </div>
+
+    <!-- Navigation Buttons -->
+    <div class="row">
+        <div class="col-12">
+            <div class="d-flex justify-content-between">
+                <button id="prevBtn" class="btn btn-outline-primary" disabled>
+                    <i class="fas fa-arrow-right me-2"></i>
+                    السابق
+                </button>
+                
+                <div>
+                    <button id="nextBtn" class="btn btn-primary" disabled>
+                        التالي
+                        <i class="fas fa-arrow-left ms-2"></i>
+                    </button>
+                    
+                    <button id="submitBtn" class="btn btn-success" style="display: none;" disabled>
+                        <i class="fas fa-paper-plane me-2"></i>
+                        تقديم الاختبار
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quiz Instructions -->
+    <div class="row mt-5">
+        <div class="col-12">
+            <div class="card bg-light">
+                <div class="card-body">
+                    <h6 class="card-title text-primary">
+                        <i class="fas fa-info-circle me-2"></i>
+                        تعليمات الاختبار
+                    </h6>
+                    <ul class="list-unstyled mb-0">
+                        <li><i class="fas fa-check text-success me-2"></i>اختر الإجابة التي تعكس تفضيلاتك الحقيقية</li>
+                        <li><i class="fas fa-check text-success me-2"></i>لا توجد إجابات صحيحة أو خاطئة</li>
+                        <li><i class="fas fa-check text-success me-2"></i>يمكنك العودة وتغيير إجاباتك قبل التقديم</li>
+                        <li><i class="fas fa-check text-success me-2"></i>سيستغرق الاختبار حوالي 10-15 دقيقة</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_css %}
+<style>
+.quiz-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.question-card {
+    background: white;
+    border-radius: 15px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-left: 5px solid var(--primary-color);
+    box-shadow: 0 0.15rem 1.75rem 0 rgba(58, 59, 69, 0.15);
+}
+
+.question-title {
+    color: #2c3e50;
+    font-weight: 600;
+}
+
+.options-container {
+    margin-top: 1.5rem;
+}
+
+.option-item {
+    background: #f8f9fc;
+    border: 2px solid transparent;
+    border-radius: 10px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.option-item:hover {
+    background: #e3e6f0;
+    border-color: var(--primary-color);
+    transform: translateY(-2px);
+}
+
+.option-item.selected {
+    background: var(--primary-color);
+    color: white;
+    border-color: var(--primary-color);
+}
+
+.option-number {
+    width: 35px;
+    height: 35px;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.likert-scale {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.5rem;
+    margin-top: 1.5rem;
+}
+
+.likert-option {
+    flex: 1;
+    text-align: center;
+    padding: 1rem 0.5rem;
+    border: 2px solid #e9ecef;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.likert-option:hover {
+    border-color: var(--primary-color);
+    background: #f8f9fc;
+}
+
+.likert-option.selected {
+    background: var(--primary-color);
+    color: white;
+    border-color: var(--primary-color);
+}
+
+.likert-number {
+    font-size: 1.25rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+.likert-text {
+    font-size: 0.875rem;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .question-card {
+        padding: 1.5rem;
+    }
+    
+    .likert-scale {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .likert-option {
+        padding: 0.75rem;
+    }
+}
+
+/* Animation */
+.fade-in-up {
+    animation: fadeInUp 0.6s ease;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+</style>
+{% endblock %}
+
+{% block extra_js %}
+<script src="{{ url_for('static', filename='js/quiz.js') }}"></script>
+<script>
+// Additional quiz-specific functionality
+document.addEventListener('DOMContentLoaded', function() {
+    // Update progress text
+    function updateProgressText(current, total) {
+        const progressText = document.getElementById('progressText');
+        if (progressText) {
+            progressText.textContent = `${current}/${total}`;
+        }
+    }
+
+    // Custom progress update for learning style quiz
+    const originalUpdateProgress = Mueen.updateProgress;
+    Mueen.updateProgress = function(current, total, containerId) {
+        originalUpdateProgress(current, total, containerId);
+        updateProgressText(current, total);
+    };
+
+    // Keyboard navigation
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+            e.preventDefault();
+            
+            if (e.key === 'ArrowRight' && window.learningStyleQuiz) {
+                const prevBtn = document.getElementById('prevBtn');
+                if (!prevBtn.disabled && window.learningStyleQuiz.currentQuestionIndex > 0) {
+                    window.learningStyleQuiz.previousQuestion();
+                }
+            } else if (e.key === 'ArrowLeft' && window.learningStyleQuiz) {
+                const nextBtn = document.getElementById('nextBtn');
+                if (!nextBtn.disabled && window.learningStyleQuiz.currentQuestionIndex < window.learningStyleQuiz.questions.length - 1) {
+                    window.learningStyleQuiz.nextQuestion();
+                }
+            }
+        }
+    });
+
+    // Number key selection for multiple choice
+    document.addEventListener('keydown', function(e) {
+        if (e.key >= '1' && e.key <= '9' && window.learningStyleQuiz) {
+            const currentQuestion = window.learningStyleQuiz.questions[window.learningStyleQuiz.currentQuestionIndex];
+            if (currentQuestion && currentQuestion.type === 'multiple_choice') {
+                const optionIndex = parseInt(e.key) - 1;
+                const options = document.querySelectorAll('.option-item');
+                if (options[optionIndex]) {
+                    options[optionIndex].click();
+                }
+            }
+        }
+    });
+});
+</script>
+{% endblock %}

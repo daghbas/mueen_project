@@ -1,0 +1,524 @@
+{% extends "base.html" %}
+
+{% block title %}نصائح الدراسة - Mueen{% endblock %}
+
+{% block content %}
+<div class="container py-4">
+    <!-- Study Tips Header -->
+    <div class="row mb-4">
+        <div class="col-12">
+            <div class="card bg-light border-0">
+                <div class="card-body text-center py-4">
+                    <i class="fas fa-lightbulb fa-3x text-warning mb-3"></i>
+                    <h1 class="display-6 fw-bold text-warning mb-3">نصائح الدراسة المخصصة</h1>
+                    <p class="lead text-muted mb-0">
+                        استراتيجيات دراسية مصممة خصيصاً لأسلوب تعلمك لتحقيق أفضل النتائج
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Alert Container -->
+    <div id="alert-container"></div>
+
+    <!-- Loading State -->
+    <div id="loadingState" class="text-center py-5">
+        <div class="spinner-border text-warning" role="status">
+            <span class="visually-hidden">جاري تحميل النصائح...</span>
+        </div>
+        <p class="mt-3 text-muted">جاري تحميل نصائح الدراسة المخصصة لك...</p>
+    </div>
+
+    <!-- Study Tips Content -->
+    <div id="studyTipsContent" style="display: none;">
+        <!-- Language Selection -->
+        <div class="row mb-4">
+            <div class="col-12">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title mb-3">اختر لغة الاقتراحات:</h5>
+                        <div class="btn-group" role="group" aria-label="Language selection">
+                            <input type="radio" class="btn-check" name="language" id="lang-ar" value="ar" autocomplete="off" checked>
+                            <label class="btn btn-outline-primary" for="lang-ar">العربية</label>
+
+                            <input type="radio" class="btn-check" name="language" id="lang-en" value="en" autocomplete="off">
+                            <label class="btn btn-outline-primary" for="lang-en">English</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Learning Style Summary -->
+        <div class="row mb-4">
+            <div class="col-12">
+                <div class="card bg-warning text-white">
+                    <div class="card-body text-center py-4">
+                        <h4 class="mb-3">أسلوب تعلمك: <span id="dominantStyle"></span></h4>
+                        <p class="mb-0" id="styleDescription">استراتيجيات مصممة خصيصاً لطريقة تعلمك الفريدة</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Learning Plan -->
+        <div class="row mb-4">
+            <div class="col-12">
+                <div class="card">
+                    <div class="card-header bg-primary text-white">
+                        <h5 class="mb-0">
+                            <i class="fas fa-clipboard-list me-2"></i>
+                            خطة التعلم المقترحة
+                        </h5>
+                    </div>
+                    <div class="card-body">
+                        <div id="learningPlanContent">
+                            <!-- Will be populated by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Course Suggestions -->
+        <div class="row mb-4">
+            <div class="col-12">
+                <div class="card">
+                    <div class="card-header bg-info text-white">
+                        <h5 class="mb-0">
+                            <i class="fas fa-graduation-cap me-2"></i>
+                            دورات وموارد مقترحة
+                        </h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="row" id="courseSuggestionsContent">
+                            <!-- Will be populated by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Study Tips Cards -->
+        <div class="row mb-4" id="studyTipsCards">
+            <!-- Will be populated by JavaScript -->
+        </div>
+    </div>
+
+    <!-- No Learning Style Warning -->
+    <div id="noLearningStyleWarning" class="text-center py-5" style="display: none;">
+        <div class="card bg-warning text-white">
+            <div class="card-body py-5">
+                <i class="fas fa-exclamation-triangle fa-3x mb-3"></i>
+                <h4 class="mb-3">لم يتم تحديد أسلوب تعلمك بعد</h4>
+                <p class="mb-4">يجب إكمال اختبار أسلوب التعلم أولاً للحصول على نصائح مخصصة</p>
+                <a href="{{ url_for('learning_quiz_page') }}" class="btn btn-light btn-lg">
+                    <i class="fas fa-brain me-2"></i>
+                    إجراء اختبار أسلوب التعلم
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Action Buttons -->
+    <div class="row mt-4" id="actionButtons" style="display: none;">
+        <div class="col-12 text-center">
+            <div class="d-grid gap-2 d-md-flex justify-content-md-center">
+                <a href="{{ url_for('dashboard') }}" class="btn btn-primary btn-lg">
+                    <i class="fas fa-tachometer-alt me-2"></i>
+                    العودة للوحة التحكم
+                </a>
+                <a href="{{ url_for('career_recommendations_page') }}" class="btn btn-info btn-lg">
+                    <i class="fas fa-bullseye me-2"></i>
+                    التوصيات المهنية
+                </a>
+                <button id="printTipsBtn" class="btn btn-success btn-lg">
+                    <i class="fas fa-print me-2"></i>
+                    طباعة النصائح
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_css %}
+<style>
+.study-tips-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.tip-card {
+    border-left: 5px solid;
+    transition: all 0.3s ease;
+    margin-bottom: 1.5rem;
+}
+
+.tip-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0.5rem 2rem rgba(0, 0, 0, 0.15);
+}
+
+.tip-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.resource-card {
+    border: none;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    margin-bottom: 1rem;
+}
+
+.resource-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0.25rem 1rem rgba(0, 0, 0, 0.15);
+}
+
+/* Learning style specific colors */
+.style-visual { border-left-color: #4e73df; color: #4e73df; }
+.style-auditory { border-left-color: #1cc88a; color: #1cc88a; }
+.style-reading_writing { border-left-color: #36b9cc; color: #36b9cc; }
+.style-kinesthetic { border-left-color: #f6c23e; color: #f6c23e; }
+.style-logical { border-left-color: #858796; color: #858796; }
+.style-social { border-left-color: #e74a3b; color: #e74a3b; }
+.style-solitary { border-left-color: #5a5c69; color: #5a5c69; }
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .tip-card {
+        margin-bottom: 1rem;
+    }
+}
+
+/* Animation */
+.fade-in {
+    animation: fadeIn 0.8s ease;
+}
+
+.slide-in-up {
+    animation: slideInUp 0.6s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Print styles */
+@media print {
+    .navbar, .footer, .btn {
+        display: none !important;
+    }
+    
+    .card {
+        border: 1px solid #000 !important;
+        box-shadow: none !important;
+    }
+    
+    .tip-card {
+        page-break-inside: avoid;
+    }
+}
+</style>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+class StudyTipsManager {
+    constructor() {
+        this.learningStyle = null;
+        this.studyTips = null;
+        this.learningPlan = null;
+        this.courseSuggestions = null;
+        this.userProgress = {}; // New property to store user's progress
+        this.isLoading = false;
+        this.selectedLanguage = 'ar'; // Default language
+    }
+
+    async loadStudyTips() {
+        this.showLoading();
+        
+        try {
+            const [resultsResponse, progressResponse] = await Promise.all([
+                Mueen.apiRequest(`/api/learning/results?lang=${this.selectedLanguage}`),
+                Mueen.apiRequest('/api/learning/progress')
+            ]);
+
+            this.learningStyle = resultsResponse.learning_style;
+            this.studyTips = resultsResponse.study_tips;
+            this.learningPlan = resultsResponse.learning_plan;
+            this.courseSuggestions = resultsResponse.course_suggestions;
+            
+            // Map progress records for easy lookup
+            this.userProgress = progressResponse.reduce((acc, item) => {
+                acc[item.resource_id] = item;
+                return acc;
+            }, {});
+
+            this.displayStudyTips();
+            
+        } catch (error) {
+            if (error.message.includes('لم يتم إجراء اختبار')) {
+                this.showNoLearningStyleWarning();
+            } else {
+                console.error('Error loading study tips:', error);
+                Mueen.showAlert('حدث خطأ في تحميل نصائح الدراسة', 'danger');
+            }
+        } finally {
+            this.hideLoading();
+        }
+    }
+
+    showLoading() {
+        this.isLoading = true;
+        document.getElementById('loadingState').style.display = 'block';
+        document.getElementById('studyTipsContent').style.display = 'none';
+        document.getElementById('noLearningStyleWarning').style.display = 'none';
+        document.getElementById('actionButtons').style.display = 'none';
+    }
+
+    hideLoading() {
+        this.isLoading = false;
+        document.getElementById('loadingState').style.display = 'none';
+    }
+
+    showNoLearningStyleWarning() {
+        document.getElementById('noLearningStyleWarning').style.display = 'block';
+        document.getElementById('actionButtons').style.display = 'block';
+    }
+
+    displayStudyTips() {
+        if (!this.learningStyle) return;
+
+        this.displayLearningStyleSummary();
+        this.displayLearningPlan();
+        this.displayCourseSuggestions();
+        this.displayStudyTipsCards();
+
+        document.getElementById('studyTipsContent').style.display = 'block';
+        document.getElementById('actionButtons').style.display = 'block';
+
+        // Add animations
+        setTimeout(() => {
+            document.getElementById('studyTipsContent').classList.add('fade-in');
+        }, 100);
+    }
+
+    displayLearningStyleSummary() {
+        const styleNames = {
+            'visual': 'البصري',
+            'auditory': 'السمعي',
+            'reading_writing': 'القراءة والكتابة',
+            'kinesthetic': 'الحسي الحركي',
+            'logical': 'المنطقي',
+            'social': 'الاجتماعي',
+            'solitary': 'الفردي'
+        };
+
+        const styleDescriptions = {
+            'visual': 'تتعلم بشكل أفضل من خلال الصور والرسوم البيانية والمخططات',
+            'auditory': 'تتعلم بشكل أفضل من خلال الاستماع والمناقشة والتفسير الشفهي',
+            'reading_writing': 'تتعلم بشكل أفضل من خلال القراءة والكتابة والملاحظات',
+            'kinesthetic': 'تتعلم بشكل أفضل من خلال الممارسة العملية والحركة',
+            'logical': 'تتعلم بشكل أفضل من خلال المنطق والأنماط والتفكير التحليلي',
+            'social': 'تتعلم بشكل أفضل من خلال العمل الجماعي والمناقشة',
+            'solitary': 'تتعلم بشكل أفضل من خلال الدراسة الفردية والتفكير المستقل'
+        };
+
+        const dominantStyle = this.learningStyle.dominant_style;
+        
+        document.getElementById('dominantStyle').textContent = styleNames[dominantStyle] || dominantStyle;
+        document.getElementById('dominantStyle').className = `style-${dominantStyle}`;
+        document.getElementById('styleDescription').textContent = styleDescriptions[dominantStyle] || 'استراتيجيات مصممة خصيصاً لطريقة تعلمك الفريدة';
+    }
+
+    displayLearningPlan() {
+        const learningPlanContent = document.getElementById('learningPlanContent');
+        if (!learningPlanContent || !this.learningPlan) return;
+
+        let planHTML = '<ul class="list-group list-group-flush">';
+        this.learningPlan.forEach((step, index) => {
+            planHTML += `
+                <li class="list-group-item d-flex align-items-center slide-in-up" style="animation-delay: ${index * 0.1}s">
+                    <span class="badge bg-primary rounded-pill me-3">${index + 1}</span>
+                    ${step}
+                </li>
+            `;
+        });
+        planHTML += '</ul>';
+        learningPlanContent.innerHTML = planHTML;
+    }
+
+    displayCourseSuggestions() {
+        const courseSuggestionsContent = document.getElementById('courseSuggestionsContent');
+        if (!courseSuggestionsContent || !this.courseSuggestions) return;
+
+        let suggestionsHTML = '';
+        this.courseSuggestions.forEach((course, index) => {
+            const progress = this.userProgress[course.id];
+            const status = progress ? progress.status : 'not_started';
+            const statusText = this.getCourseStatusText(status);
+            const statusClass = this.getCourseStatusClass(status);
+
+            suggestionsHTML += `
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card h-100 shadow-sm slide-in-up" style="animation-delay: ${index * 0.1}s">
+                        ${course.image ? `<img src="${course.image}" class="card-img-top" alt="${course.title}">` : ''}
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">${course.title}</h5>
+                            <p class="card-text text-muted flex-grow-1">${course.description}</p>
+                            <div class="d-flex justify-content-between align-items-center mt-2">
+                                <span class="badge bg-secondary">${course.provider}</span>
+                                <span class="badge bg-${course.cost === 'free' ? 'success' : 'warning'}">${course.cost === 'free' ? 'مجاني' : 'مدفوع'}</span>
+                            </div>
+                            <div class="mt-3">
+                                <a href="${course.url}" target="_blank" class="btn btn-primary btn-sm w-100 mb-2">
+                                    <i class="fas fa-external-link-alt me-2"></i>
+                                    اذهب للدورة
+                                </a>
+                                <div class="dropdown w-100">
+                                    <button class="btn ${statusClass} btn-sm dropdown-toggle w-100" type="button" id="dropdownMenuButton-${course.id}" data-bs-toggle="dropdown" aria-expanded="false">
+                                        <i class="fas fa-spinner me-2"></i>
+                                        ${statusText}
+                                    </button>
+                                    <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton-${course.id}">
+                                        <li><a class="dropdown-item" href="#" data-resource-id="${course.id}" data-status="not_started">لم تبدأ</a></li>
+                                        <li><a class="dropdown-item" href="#" data-resource-id="${course.id}" data-status="in_progress">قيد التقدم</a></li>
+                                        <li><a class="dropdown-item" href="#" data-resource-id="${course.id}" data-status="completed">اكتملت</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+        });
+        courseSuggestionsContent.innerHTML = suggestionsHTML;
+        this.setupProgressEventListeners();
+    }
+
+    displayStudyTipsCards() {
+        const studyTipsCards = document.getElementById('studyTipsCards');
+        if (!studyTipsCards || !this.studyTips) return;
+
+        let tipsHTML = '';
+
+        this.studyTips.forEach((tip, index) => {
+            const styleClass = `style-${this.learningStyle.dominant_style}`;
+            
+            tipsHTML += `
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card tip-card h-100 ${styleClass} slide-in-up" style="animation-delay: ${index * 0.1}s">
+                        <div class="card-body">
+                            <div class="text-center mb-3">
+                                <div class="tip-icon ${styleClass} bg-light">
+                                    <i class="fas fa-lightbulb"></i>
+                                </div>
+                            </div>
+                            <p class="card-text">${tip}</p>
+                        </div>
+                    </div>
+                </div>
+            `;
+        });
+
+        studyTipsCards.innerHTML = tipsHTML;
+    }
+
+    getCourseStatusText(status) {
+        switch (status) {
+            case 'not_started': return 'لم تبدأ';
+            case 'in_progress': return 'قيد التقدم';
+            case 'completed': return 'اكتملت';
+            default: return 'غير معروف';
+        }
+    }
+
+    getCourseStatusClass(status) {
+        switch (status) {
+            case 'not_started': return 'btn-secondary';
+            case 'in_progress': return 'btn-info';
+            case 'completed': return 'btn-success';
+            default: return 'btn-secondary';
+        }
+    }
+
+    setupProgressEventListeners() {
+        document.querySelectorAll('#courseSuggestionsContent .dropdown-item').forEach(item => {
+            item.addEventListener('click', async (e) => {
+                e.preventDefault();
+                const resourceId = e.target.dataset.resourceId;
+                const newStatus = e.target.dataset.status;
+                
+                try {
+                    const response = await Mueen.apiRequest(`/api/learning/progress/${resourceId}`, {
+                        method: 'POST',
+                        body: JSON.stringify({ status: newStatus })
+                    });
+                    Mueen.showAlert(response.message, 'success');
+                    // Update local progress and re-display suggestions
+                    this.userProgress[resourceId] = response.progress;
+                    this.displayCourseSuggestions();
+                } catch (error) {
+                    console.error('Error updating progress:', error);
+                    Mueen.showAlert(error.message || 'حدث خطأ في تحديث التقدم', 'danger');
+                }
+            });
+        });
+    }
+    
+    printTips() {
+        window.print();
+    }
+}
+
+// Global instance
+window.studyTipsManager = new StudyTipsManager();
+
+// Initialize on page load
+document.addEventListener('DOMContentLoaded', function() {
+    window.studyTipsManager.loadStudyTips();
+
+    // Setup event listeners
+    const printTipsBtn = document.getElementById('printTipsBtn');
+    if (printTipsBtn) {
+        printTipsBtn.addEventListener('click', function() {
+            window.studyTipsManager.printTips();
+        });
+    }
+
+    // Language selection event listeners
+    document.querySelectorAll('input[name="language"]').forEach(radio => {
+        radio.addEventListener('change', (e) => {
+            window.studyTipsManager.selectedLanguage = e.target.value;
+            window.studyTipsManager.loadStudyTips(); // Reload tips with new language
+        });
+    });
+});
+</script>
+{% endblock %}

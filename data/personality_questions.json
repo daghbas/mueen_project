@@ -1,0 +1,135 @@
+{
+  "title": "تقييم الشخصية - نموذج الخمسة الكبار",
+  "description": "هذا التقييم يساعد على فهم سمات شخصيتك الرئيسية",
+  "questions": [
+    {
+      "id": 1,
+      "question": "أحب تجربة أشياء جديدة ومختلفة",
+      "type": "likert",
+      "trait": "openness"
+    },
+    {
+      "id": 2,
+      "question": "أنا شخص منظم ودقيق في عملي",
+      "type": "likert",
+      "trait": "conscientiousness"
+    },
+    {
+      "id": 3,
+      "question": "أستمتع بالتفاعل مع الآخرين والأنشطة الاجتماعية",
+      "type": "likert",
+      "trait": "extraversion"
+    },
+    {
+      "id": 4,
+      "question": "أثق بالناس وأحب مساعدتهم",
+      "type": "likert",
+      "trait": "agreeableness"
+    },
+    {
+      "id": 5,
+      "question": "أشعر بالقلق والتوتر في كثير من الأحيان",
+      "type": "likert",
+      "trait": "neuroticism"
+    },
+    {
+      "id": 6,
+      "question": "أقدر الفن والجمال والإبداع",
+      "type": "likert",
+      "trait": "openness"
+    },
+    {
+      "id": 7,
+      "question": "أحافظ على التزاماتي ومواعيدي",
+      "type": "likert",
+      "trait": "conscientiousness"
+    },
+    {
+      "id": 8,
+      "question": "أحب أن أكون محور الاهتمام في التجمعات",
+      "type": "likert",
+      "trait": "extraversion"
+    },
+    {
+      "id": 9,
+      "question": "أتعامل مع الآخرين بلطف واحترام",
+      "type": "likert",
+      "trait": "agreeableness"
+    },
+    {
+      "id": 10,
+      "question": "تتغير مشاعري بسرعة",
+      "type": "likert",
+      "trait": "neuroticism"
+    },
+    {
+      "id": 11,
+      "question": "أحب الأفكار المجردة والفلسفية",
+      "type": "likert",
+      "trait": "openness"
+    },
+    {
+      "id": 12,
+      "question": "أعمل بجد لتحقيق أهدافي",
+      "type": "likert",
+      "trait": "conscientiousness"
+    },
+    {
+      "id": 13,
+      "question": "أفضل قضاء الوقت مع الآخرين على البقاء وحيداً",
+      "type": "likert",
+      "trait": "extraversion"
+    },
+    {
+      "id": 14,
+      "question": "أسامح الآخرين بسهولة",
+      "type": "likert",
+      "trait": "agreeableness"
+    },
+    {
+      "id": 15,
+      "question": "أشعر بالهدوء والاستقرار العاطفي عادة",
+      "type": "likert",
+      "trait": "neuroticism",
+      "reverse": true
+    },
+    {
+      "id": 16,
+      "question": "أحب استكشاف أماكن وثقافات جديدة",
+      "type": "likert",
+      "trait": "openness"
+    },
+    {
+      "id": 17,
+      "question": "أنجز مهامي في الوقت المحدد",
+      "type": "likert",
+      "trait": "conscientiousness"
+    },
+    {
+      "id": 18,
+      "question": "أشعر بالطاقة عندما أكون مع الآخرين",
+      "type": "likert",
+      "trait": "extraversion"
+    },
+    {
+      "id": 19,
+      "question": "أحاول فهم وجهات نظر الآخرين",
+      "type": "likert",
+      "trait": "agreeableness"
+    },
+    {
+      "id": 20,
+      "question": "أتعامل مع الضغوط بهدوء",
+      "type": "likert",
+      "trait": "neuroticism",
+      "reverse": true
+    }
+  ],
+  "likert_scale": {
+    "1": "أختلف بشدة",
+    "2": "أختلف",
+    "3": "محايد",
+    "4": "أوافق",
+    "5": "أوافق بشدة"
+  }
+}

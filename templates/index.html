@@ -1,0 +1,243 @@
+{% extends "base.html" %}
+
+{% block title %}Mueen - منصة التوجيه الأكاديمي والمهني الذكية{% endblock %}
+
+{% block content %}
+<div class="hero-section bg-gradient-primary text-white py-5">
+    <div class="container">
+        <div class="row align-items-center min-vh-75">
+            <div class="col-lg-6">
+                <h1 class="display-4 fw-bold mb-4">
+                    اكتشف مسارك الأكاديمي والمهني
+                    <span class="text-warning">بذكاء</span>
+                </h1>
+                <p class="lead mb-4">
+                    منصة معين تستخدم الذكاء الاصطناعي لتحليل أسلوب تعلمك وشخصيتك لتقدم لك
+                    توصيات مهنية دقيقة ونصائح دراسية مخصصة
+                </p>
+                <div class="d-grid gap-2 d-md-flex justify-content-md-start">
+                    {% if not session.user_id %}
+                    <a href="{{ url_for('register_page') }}" class="btn btn-warning btn-lg px-4 me-md-2">
+                        <i class="fas fa-rocket me-2"></i>
+                        ابدأ رحلتك الآن
+                    </a>
+                    <a href="{{ url_for('login_page') }}" class="btn btn-outline-light btn-lg px-4">
+                        تسجيل الدخول
+                    </a>
+                    {% else %}
+                    <a href="{{ url_for('dashboard') }}" class="btn btn-warning btn-lg px-4 me-md-2">
+                        <i class="fas fa-tachometer-alt me-2"></i>
+                        لوحة التحكم
+                    </a>
+                    {% endif %}
+                </div>
+            </div>
+            <div class="col-lg-6 text-center">
+                <img src="https://via.placeholder.com/500x400/4e73df/ffffff?text=AI+Learning" 
+                     alt="AI Learning" class="img-fluid rounded-3 shadow">
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Features Section -->
+<section class="py-5">
+    <div class="container">
+        <div class="row text-center mb-5">
+            <div class="col-lg-8 mx-auto">
+                <h2 class="display-5 fw-bold text-primary mb-4">لماذا منصة معين؟</h2>
+                <p class="lead text-muted">
+                    نقدم لك تجربة فريدة في اكتشاف ذاتك وتطوير مسارك المهني باستخدام أحدث تقنيات الذكاء الاصطناعي
+                </p>
+            </div>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body text-center p-4">
+                        <div class="feature-icon bg-primary text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3">
+                            <i class="fas fa-brain fa-2x"></i>
+                        </div>
+                        <h4 class="card-title text-primary mb-3">تحليل أسلوب التعلم</h4>
+                        <p class="card-text text-muted">
+                            اكتشف أسلوب التعلم الأنسب لك من خلال اختبار علمي متقدم يحدد ما إذا كنت متعلماً بصرياً أم سمعياً أم حركياً
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body text-center p-4">
+                        <div class="feature-icon bg-success text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3">
+                            <i class="fas fa-user-circle fa-2x"></i>
+                        </div>
+                        <h4 class="card-title text-success mb-3">تقييم الشخصية</h4>
+                        <p class="card-text text-muted">
+                            تحليل شامل لسمات شخصيتك باستخدام نموذج الخمسة الكبار لفهم نقاط قوتك وتوجهاتك الطبيعية
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body text-center p-4">
+                        <div class="feature-icon bg-warning text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3">
+                            <i class="fas fa-bullseye fa-2x"></i>
+                        </div>
+                        <h4 class="card-title text-warning mb-3">توصيات مهنية ذكية</h4>
+                        <p class="card-text text-muted">
+                            احصل على توصيات مهنية دقيقة بناءً على شخصيتك واهتماماتك وأسلوب تعلمك باستخدام الذكاء الاصطناعي
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body text-center p-4">
+                        <div class="feature-icon bg-info text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3">
+                            <i class="fas fa-lightbulb fa-2x"></i>
+                        </div>
+                        <h4 class="card-title text-info mb-3">نصائح دراسية مخصصة</h4>
+                        <p class="card-text text-muted">
+                            استراتيجيات ونصائح دراسية مصممة خصيصاً لأسلوب تعلمك لتحقيق أفضل النتائج الأكاديمية
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body text-center p-4">
+                        <div class="feature-icon bg-danger text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3">
+                            <i class="fas fa-chart-line fa-2x"></i>
+                        </div>
+                        <h4 class="card-title text-danger mb-3">تتبع التطور</h4>
+                        <p class="card-text text-muted">
+                            راقب تطورك الأكاديمي والمهني مع تقارير مفصلة وإحصائيات تساعدك على تحسين الأداء
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body text-center p-4">
+                        <div class="feature-icon bg-dark text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3">
+                            <i class="fas fa-robot fa-2x"></i>
+                        </div>
+                        <h4 class="card-title text-dark mb-3">ذكاء اصطناعي متقدم</h4>
+                        <p class="card-text text-muted">
+                            تقنيات ذكاء اصطناعي حديثة لتحليل دقيق وتوصيات شخصية تتطور مع احتياجاتك
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- How It Works Section -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <div class="row text-center mb-5">
+            <div class="col-lg-8 mx-auto">
+                <h2 class="display-5 fw-bold text-primary mb-4">كيف تعمل المنصة؟</h2>
+            </div>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-3 text-center">
+                <div class="step-number bg-primary text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3">
+                    <span class="fw-bold">1</span>
+                </div>
+                <h5 class="text-primary mb-3">إنشاء حساب</h5>
+                <p class="text-muted">سجل في المنصة وأنشئ ملفك الشخصي</p>
+            </div>
+
+            <div class="col-md-3 text-center">
+                <div class="step-number bg-success text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3">
+                    <span class="fw-bold">2</span>
+                </div>
+                <h5 class="text-success mb-3">إجراء التقييمات</h5>
+                <p class="text-muted">أكمل اختبارات أسلوب التعلم والشخصية والاهتمامات</p>
+            </div>
+
+            <div class="col-md-3 text-center">
+                <div class="step-number bg-warning text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3">
+                    <span class="fw-bold">3</span>
+                </div>
+                <h5 class="text-warning mb-3">تحليل النتائج</h5>
+                <p class="text-muted">الذكاء الاصطناعي يحلل إجاباتك ويحدد ملفك الشخصي</p>
+            </div>
+
+            <div class="col-md-3 text-center">
+                <div class="step-number bg-info text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3">
+                    <span class="fw-bold">4</span>
+                </div>
+                <h5 class="text-info mb-3">احصل على التوصيات</h5>
+                <p class="text-muted">اطلع على توصياتك المهنية والنصائح الدراسية</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Call to Action -->
+<section class="py-5 bg-primary text-white">
+    <div class="container text-center">
+        <div class="row">
+            <div class="col-lg-8 mx-auto">
+                <h2 class="display-6 fw-bold mb-4">ابدأ رحلة اكتشاف مسارك المهني اليوم</h2>
+                <p class="lead mb-4">
+                    انضم إلى آلاف الطلاب الذين اكتشفوا مسارهم المهني المناسب مع منصة معين
+                </p>
+                {% if not session.user_id %}
+                <a href="{{ url_for('register_page') }}" class="btn btn-warning btn-lg px-5 py-3">
+                    <i class="fas fa-user-plus me-2"></i>
+                    إنشاء حساب مجاني
+                </a>
+                {% else %}
+                <a href="{{ url_for('dashboard') }}" class="btn btn-warning btn-lg px-5 py-3">
+                    <i class="fas fa-arrow-left me-2"></i>
+                    العودة إلى لوحة التحكم
+                </a>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
+
+{% block extra_css %}
+<style>
+.hero-section {
+    background: linear-gradient(135deg, #4e73df 0%, #224abe 100%);
+}
+
+.feature-icon {
+    width: 80px;
+    height: 80px;
+}
+
+.step-number {
+    width: 60px;
+    height: 60px;
+    font-size: 1.5rem;
+}
+
+.card {
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.min-vh-75 {
+    min-height: 75vh;
+}
+</style>
+{% endblock %}

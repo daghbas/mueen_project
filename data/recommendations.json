@@ -1,0 +1,6002 @@
+[
+  {
+    "student_id":1,
+    "recommended_major":"القانون",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":2,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":3,
+    "recommended_major":"القانون",
+    "recommended_career":"طبيب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":4,
+    "recommended_major":"القانون",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":5,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":6,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":7,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محامي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":8,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محاسب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":9,
+    "recommended_major":"القانون",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":10,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":11,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":12,
+    "recommended_major":"القانون",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":13,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":14,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":15,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"طبيب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":16,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":17,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":18,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":19,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محاسب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":20,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":21,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":22,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":23,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":24,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محاسب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":25,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":26,
+    "recommended_major":"القانون",
+    "recommended_career":"طبيب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":27,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":28,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":29,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":30,
+    "recommended_major":"القانون",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":31,
+    "recommended_major":"القانون",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":32,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"طبيب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":33,
+    "recommended_major":"القانون",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":34,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":35,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"طبيب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":36,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":37,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":38,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محامي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":39,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"محاسب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":40,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"محامي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":41,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":42,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":43,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":44,
+    "recommended_major":"القانون",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":45,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":46,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"طبيب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":47,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":48,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"طبيب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":49,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"طبيب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":50,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محامي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":51,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":52,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":53,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":54,
+    "recommended_major":"القانون",
+    "recommended_career":"محاسب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":55,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":56,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"محامي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":57,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":58,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"طبيب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":59,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":60,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"طبيب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":61,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"طبيب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":62,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":63,
+    "recommended_major":"القانون",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":64,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":65,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"طبيب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":66,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":67,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":68,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محامي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":69,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"طبيب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":70,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":71,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":72,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":73,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":74,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":75,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"طبيب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":76,
+    "recommended_major":"القانون",
+    "recommended_career":"محامي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":77,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":78,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محامي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":79,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":80,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":81,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"محاسب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":82,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":83,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":84,
+    "recommended_major":"القانون",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":85,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":86,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":87,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محامي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":88,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":89,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"محامي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":90,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":91,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"طبيب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":92,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":93,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":94,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"طبيب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":95,
+    "recommended_major":"القانون",
+    "recommended_career":"طبيب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":96,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":97,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":98,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"طبيب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":99,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":100,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"محامي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":101,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":102,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":103,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":104,
+    "recommended_major":"القانون",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":105,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":106,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محاسب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":107,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محامي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":108,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":109,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":110,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":111,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":112,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":113,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":114,
+    "recommended_major":"القانون",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":115,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محامي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":116,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":117,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":118,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":119,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"محامي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":120,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":121,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":122,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محاسب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":123,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":124,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":125,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":126,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"محامي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":127,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"محامي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":128,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":129,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":130,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"محامي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":131,
+    "recommended_major":"القانون",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":132,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":133,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محامي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":134,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محامي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":135,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":136,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":137,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محامي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":138,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":139,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"طبيب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":140,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"محاسب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":141,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":142,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"طبيب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":143,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محاسب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":144,
+    "recommended_major":"القانون",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":145,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محامي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":146,
+    "recommended_major":"القانون",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":147,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":148,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":149,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":150,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"محامي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":151,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":152,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":153,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":154,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":155,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"محامي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":156,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"محامي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":157,
+    "recommended_major":"القانون",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":158,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":159,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":160,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":161,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":162,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":163,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":164,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"طبيب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":165,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":166,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"محامي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":167,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":168,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":169,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":170,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":171,
+    "recommended_major":"القانون",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":172,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":173,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"محاسب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":174,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":175,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":176,
+    "recommended_major":"القانون",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":177,
+    "recommended_major":"القانون",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":178,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":179,
+    "recommended_major":"القانون",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":180,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":181,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محاسب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":182,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":183,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":184,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":185,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":186,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":187,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":188,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":189,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":190,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"محامي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":191,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":192,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":193,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"طبيب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":194,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"طبيب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":195,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":196,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":197,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"طبيب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":198,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":199,
+    "recommended_major":"القانون",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":200,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":201,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محامي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":202,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":203,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":204,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":205,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":206,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":207,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":208,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محاسب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":209,
+    "recommended_major":"القانون",
+    "recommended_career":"طبيب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":210,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":211,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محامي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":212,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محامي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":213,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":214,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":215,
+    "recommended_major":"القانون",
+    "recommended_career":"طبيب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":216,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":217,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":218,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"طبيب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":219,
+    "recommended_major":"القانون",
+    "recommended_career":"طبيب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":220,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":221,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":222,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"طبيب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":223,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":224,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":225,
+    "recommended_major":"القانون",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":226,
+    "recommended_major":"القانون",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":227,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":228,
+    "recommended_major":"القانون",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":229,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"محامي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":230,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":231,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":232,
+    "recommended_major":"القانون",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":233,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":234,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":235,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محامي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":236,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"طبيب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":237,
+    "recommended_major":"القانون",
+    "recommended_career":"محاسب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":238,
+    "recommended_major":"القانون",
+    "recommended_career":"طبيب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":239,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":240,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":241,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":242,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":243,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":244,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":245,
+    "recommended_major":"القانون",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":246,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"محامي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":247,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":248,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"طبيب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":249,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":250,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"طبيب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":251,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"محاسب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":252,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":253,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":254,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":255,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":256,
+    "recommended_major":"القانون",
+    "recommended_career":"محاسب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":257,
+    "recommended_major":"القانون",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":258,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":259,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محامي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":260,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":261,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محامي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":262,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محاسب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":263,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":264,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محامي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":265,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":266,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":267,
+    "recommended_major":"القانون",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":268,
+    "recommended_major":"القانون",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":269,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":270,
+    "recommended_major":"القانون",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":271,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":272,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محامي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":273,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"محاسب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":274,
+    "recommended_major":"القانون",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":275,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":276,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":277,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"محاسب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":278,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":279,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":280,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"طبيب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":281,
+    "recommended_major":"القانون",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":282,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":283,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":284,
+    "recommended_major":"القانون",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":285,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":286,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"محامي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":287,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":288,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":289,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":290,
+    "recommended_major":"القانون",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":291,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":292,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":293,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":294,
+    "recommended_major":"القانون",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":295,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"طبيب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":296,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":297,
+    "recommended_major":"القانون",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":298,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"طبيب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":299,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":300,
+    "recommended_major":"القانون",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":301,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":302,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":303,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محاسب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":304,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محامي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":305,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"طبيب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":306,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":307,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محاسب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":308,
+    "recommended_major":"القانون",
+    "recommended_career":"محامي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":309,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":310,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":311,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":312,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":313,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":314,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"محامي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":315,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"طبيب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":316,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":317,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":318,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":319,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":320,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":321,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":322,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":323,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":324,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":325,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":326,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":327,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":328,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"محامي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":329,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":330,
+    "recommended_major":"القانون",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":331,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":332,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":333,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":334,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"طبيب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":335,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"طبيب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":336,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":337,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محامي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":338,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":339,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":340,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محاسب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":341,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"محامي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":342,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":343,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محاسب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":344,
+    "recommended_major":"القانون",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":345,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":346,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":347,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محامي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":348,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":349,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":350,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":351,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":352,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":353,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":354,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"طبيب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":355,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":356,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"طبيب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":357,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"طبيب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":358,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":359,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"محامي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":360,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"محاسب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":361,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محامي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":362,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محامي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":363,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"محامي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":364,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":365,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":366,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":367,
+    "recommended_major":"القانون",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":368,
+    "recommended_major":"القانون",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":369,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محامي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":370,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"محاسب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":371,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":372,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"طبيب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":373,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":374,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":375,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":376,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":377,
+    "recommended_major":"القانون",
+    "recommended_career":"طبيب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":378,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":379,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":380,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محامي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":381,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"طبيب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":382,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":383,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"طبيب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":384,
+    "recommended_major":"القانون",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":385,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"طبيب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":386,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محاسب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":387,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":388,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":389,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"طبيب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":390,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":391,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":392,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":393,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":394,
+    "recommended_major":"القانون",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":395,
+    "recommended_major":"القانون",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":396,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":397,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":398,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":399,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":400,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محاسب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":401,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"طبيب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":402,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محامي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":403,
+    "recommended_major":"القانون",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":404,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":405,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":406,
+    "recommended_major":"القانون",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":407,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":408,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":409,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":410,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":411,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":412,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":413,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محاسب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":414,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":415,
+    "recommended_major":"القانون",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":416,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":417,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":418,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":419,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محاسب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":420,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"محامي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":421,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"طبيب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":422,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"محاسب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":423,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":424,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":425,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":426,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":427,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"طبيب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":428,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":429,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محاسب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":430,
+    "recommended_major":"القانون",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":431,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":432,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"طبيب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":433,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محامي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":434,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"محامي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":435,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":436,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":437,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محامي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":438,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":439,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":440,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":441,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":442,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"طبيب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":443,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":444,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":445,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":446,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"طبيب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":447,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محامي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":448,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"محامي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":449,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محامي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":450,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":451,
+    "recommended_major":"القانون",
+    "recommended_career":"طبيب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":452,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"طبيب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":453,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":454,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"طبيب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":455,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":456,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":457,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":458,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":459,
+    "recommended_major":"القانون",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":460,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":461,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":462,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":463,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":464,
+    "recommended_major":"القانون",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":465,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":466,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":467,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":468,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محامي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":469,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"طبيب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":470,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":471,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":472,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محاسب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":473,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"محاسب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":474,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":475,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"محامي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":476,
+    "recommended_major":"القانون",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":477,
+    "recommended_major":"القانون",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":478,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":479,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":480,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":481,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"طبيب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":482,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"طبيب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":483,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":484,
+    "recommended_major":"القانون",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":485,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":486,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":487,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":488,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":489,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"طبيب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":490,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":491,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"محاسب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":492,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":493,
+    "recommended_major":"القانون",
+    "recommended_career":"محامي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":494,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":495,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":496,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":497,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":498,
+    "recommended_major":"القانون",
+    "recommended_career":"محامي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":499,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"طبيب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":500,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"محامي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":501,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"محامي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":502,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":503,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"طبيب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":504,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":505,
+    "recommended_major":"القانون",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":506,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":507,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محامي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":508,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محامي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":509,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":510,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":511,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":512,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محامي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":513,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":514,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":515,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":516,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"محاسب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":517,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":518,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":519,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محامي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":520,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":521,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محاسب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":522,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":523,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"محاسب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":524,
+    "recommended_major":"القانون",
+    "recommended_career":"محامي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":525,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":526,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محامي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":527,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"طبيب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":528,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":529,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":530,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":531,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":532,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محامي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":533,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"محامي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":534,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"طبيب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":535,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":536,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":537,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":538,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محامي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":539,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محامي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":540,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":541,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"طبيب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":542,
+    "recommended_major":"القانون",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":543,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":544,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":545,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":546,
+    "recommended_major":"القانون",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":547,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":548,
+    "recommended_major":"القانون",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":549,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":550,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":551,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":552,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":553,
+    "recommended_major":"القانون",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":554,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":555,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":556,
+    "recommended_major":"القانون",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":557,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":558,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"طبيب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":559,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":560,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"طبيب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":561,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":562,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":563,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"محامي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":564,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"طبيب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":565,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":566,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":567,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محاسب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":568,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":569,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":570,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":571,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"طبيب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":572,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":573,
+    "recommended_major":"القانون",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":574,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":575,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":576,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":577,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":578,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":579,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"طبيب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":580,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":581,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":582,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":583,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":584,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":585,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محامي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":586,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":587,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محامي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":588,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":589,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":590,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":591,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":592,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محامي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":593,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":594,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":595,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":596,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":597,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":598,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":599,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":600,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":601,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":602,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":603,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محاسب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":604,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":605,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محاسب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":606,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":607,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":608,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محامي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":609,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":610,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":611,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":612,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محاسب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":613,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":614,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":615,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"طبيب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":616,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":617,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":618,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محامي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":619,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":620,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محامي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":621,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":622,
+    "recommended_major":"القانون",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":623,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":624,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":625,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":626,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":627,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":628,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":629,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"محامي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":630,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"محامي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":631,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"محاسب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":632,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":633,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"طبيب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":634,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":635,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"محاسب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":636,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":637,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":638,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":639,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محامي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":640,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":641,
+    "recommended_major":"القانون",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":642,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":643,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":644,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"طبيب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":645,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":646,
+    "recommended_major":"القانون",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":647,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"محاسب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":648,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":649,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":650,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":651,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":652,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محاسب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":653,
+    "recommended_major":"القانون",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":654,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":655,
+    "recommended_major":"القانون",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":656,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":657,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":658,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":659,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"طبيب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":660,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":661,
+    "recommended_major":"القانون",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":662,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":663,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":664,
+    "recommended_major":"القانون",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":665,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"طبيب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":666,
+    "recommended_major":"القانون",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":667,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":668,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"طبيب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":669,
+    "recommended_major":"القانون",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":670,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"محامي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":671,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":672,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":673,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":674,
+    "recommended_major":"القانون",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":675,
+    "recommended_major":"القانون",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":676,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":677,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":678,
+    "recommended_major":"القانون",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":679,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":680,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محامي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":681,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محامي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":682,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":683,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":684,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":685,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":686,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":687,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"محامي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":688,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":689,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":690,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":691,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":692,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":693,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":694,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"طبيب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":695,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":696,
+    "recommended_major":"القانون",
+    "recommended_career":"محاسب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":697,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":698,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":699,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":700,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":701,
+    "recommended_major":"القانون",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":702,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":703,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":704,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":705,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":706,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":707,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":708,
+    "recommended_major":"القانون",
+    "recommended_career":"طبيب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":709,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":710,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":711,
+    "recommended_major":"القانون",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":712,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":713,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"طبيب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":714,
+    "recommended_major":"القانون",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":715,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":716,
+    "recommended_major":"القانون",
+    "recommended_career":"محامي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":717,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":718,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":719,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":720,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":721,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":722,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"طبيب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":723,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"محامي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":724,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":725,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"طبيب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":726,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":727,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"طبيب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":728,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":729,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"طبيب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":730,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"محامي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":731,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":732,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":733,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محاسب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":734,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":735,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":736,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":737,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":738,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":739,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"محامي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":740,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"محامي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":741,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"طبيب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":742,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":743,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":744,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":745,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":746,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":747,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":748,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":749,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"محامي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":750,
+    "recommended_major":"القانون",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":751,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":752,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":753,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":754,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"طبيب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":755,
+    "recommended_major":"القانون",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":756,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محاسب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":757,
+    "recommended_major":"القانون",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":758,
+    "recommended_major":"القانون",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":759,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":760,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محاسب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":761,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":762,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محامي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":763,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":764,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":765,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":766,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":767,
+    "recommended_major":"القانون",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":768,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":769,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":770,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":771,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"محامي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":772,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":773,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":774,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":775,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"طبيب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":776,
+    "recommended_major":"القانون",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":777,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":778,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":779,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":780,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"طبيب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":781,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"طبيب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":782,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محاسب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":783,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":784,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":785,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":786,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"طبيب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":787,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محامي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":788,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":789,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":790,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":791,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محامي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":792,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":793,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":794,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":795,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":796,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":797,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":798,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":799,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":800,
+    "recommended_major":"القانون",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":801,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"محامي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":802,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":803,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"طبيب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":804,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":805,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محامي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":806,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":807,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":808,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"طبيب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":809,
+    "recommended_major":"القانون",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":810,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":811,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"طبيب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":812,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":813,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"محامي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":814,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محامي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":815,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":816,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":817,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":818,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":819,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محامي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":820,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محامي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":821,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":822,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":823,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محامي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":824,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"محاسب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":825,
+    "recommended_major":"القانون",
+    "recommended_career":"طبيب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":826,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":827,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":828,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":829,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":830,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":831,
+    "recommended_major":"القانون",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":832,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":833,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":834,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"طبيب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":835,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":836,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"طبيب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":837,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":838,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":839,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":840,
+    "recommended_major":"القانون",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":841,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":842,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":843,
+    "recommended_major":"القانون",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":844,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":845,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"محامي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":846,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":847,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"طبيب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":848,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":849,
+    "recommended_major":"القانون",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":850,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محاسب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":851,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":852,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"محامي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":853,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"طبيب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":854,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":855,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":856,
+    "recommended_major":"القانون",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":857,
+    "recommended_major":"القانون",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":858,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":859,
+    "recommended_major":"القانون",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":860,
+    "recommended_major":"القانون",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":861,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":862,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"طبيب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":863,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":864,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":865,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":866,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":867,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":868,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":869,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":870,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محاسب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":871,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":872,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"طبيب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":873,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":874,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"طبيب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":875,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":876,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":877,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":878,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"طبيب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":879,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":880,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":881,
+    "recommended_major":"القانون",
+    "recommended_career":"طبيب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":882,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":883,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":884,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":885,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":886,
+    "recommended_major":"القانون",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":887,
+    "recommended_major":"القانون",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":888,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محامي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":889,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":890,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":891,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":892,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":893,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":894,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":895,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":896,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":897,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":898,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محامي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":899,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محامي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":900,
+    "recommended_major":"القانون",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":901,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محامي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":902,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":903,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":904,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":905,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"طبيب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":906,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محامي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":907,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":908,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":909,
+    "recommended_major":"القانون",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":910,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":911,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":912,
+    "recommended_major":"القانون",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":913,
+    "recommended_major":"القانون",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":914,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":915,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":916,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"طبيب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":917,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":918,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":919,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":920,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":921,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":922,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":923,
+    "recommended_major":"القانون",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":924,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محامي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":925,
+    "recommended_major":"القانون",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":926,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"طبيب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":927,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":928,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":929,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":930,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"طبيب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":931,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":932,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"طبيب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":933,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محامي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":934,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":935,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"طبيب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":936,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":937,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":938,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":939,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":940,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":941,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":942,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"محامي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":943,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":944,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":945,
+    "recommended_major":"القانون",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":946,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":947,
+    "recommended_major":"القانون",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":948,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":949,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":950,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":951,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محامي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":952,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":953,
+    "recommended_major":"القانون",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":954,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"محاسب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":955,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":956,
+    "recommended_major":"القانون",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":957,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":958,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":959,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"طبيب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":960,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":961,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"طبيب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":962,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"طبيب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":963,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"طبيب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":964,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محامي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":965,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":966,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":967,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":968,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محامي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":969,
+    "recommended_major":"القانون",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":970,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":971,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":972,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"محامي",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":973,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":974,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"طبيب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":975,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":976,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"طبيب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":977,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":978,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"محامي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":979,
+    "recommended_major":"اللغة العربية",
+    "recommended_career":"محلل بيانات",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":980,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محاسب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":981,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":982,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":983,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":984,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"محامي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":985,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":986,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":987,
+    "recommended_major":"القانون",
+    "recommended_career":"محامي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":988,
+    "recommended_major":"الهندسة الكهربائية",
+    "recommended_career":"طبيب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":989,
+    "recommended_major":"القانون",
+    "recommended_career":"محاسب",
+    "recommended_resource":"أساسيات البرمجة بلغة بايثون"
+  },
+  {
+    "student_id":990,
+    "recommended_major":"القانون",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":991,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"باحث علمي",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":992,
+    "recommended_major":"الطب والجراحة",
+    "recommended_career":"مهندس برمجيات",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":993,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":994,
+    "recommended_major":"القانون",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":995,
+    "recommended_major":"القانون",
+    "recommended_career":"أستاذ جامعي",
+    "recommended_resource":"مقدمة في الذكاء الاصطناعي"
+  },
+  {
+    "student_id":996,
+    "recommended_major":"علوم الحاسب",
+    "recommended_career":"طبيب",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":997,
+    "recommended_major":"القانون",
+    "recommended_career":"محاسب",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":998,
+    "recommended_major":"هندسة الحاسب",
+    "recommended_career":"محامي",
+    "recommended_resource":"القيادة الفعّالة"
+  },
+  {
+    "student_id":999,
+    "recommended_major":"الرياضيات التطبيقية",
+    "recommended_career":"مدير مشروع",
+    "recommended_resource":"مبادئ إدارة الوقت"
+  },
+  {
+    "student_id":1000,
+    "recommended_major":"إدارة الأعمال",
+    "recommended_career":"محامي",
+    "recommended_resource":"القيادة الفعّالة"
+  }
+]

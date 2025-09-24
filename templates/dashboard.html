@@ -1,0 +1,419 @@
+{% extends "base.html" %}
+
+{% block title %}لوحة التحكم - Mueen{% endblock %}
+
+{% block content %}
+<div class="container-fluid py-4">
+    <!-- Welcome Section -->
+    <div class="row mb-4">
+        <div class="col-12">
+            <div class="card dashboard-card text-white">
+                <div class="card-body">
+                    <div class="row align-items-center">
+                        <div class="col-md-8">
+                            <h2 class="card-title mb-3">
+                                <i class="fas fa-star me-2"></i>
+                                أهلاً بك في منصة معين
+                            </h2>
+                            <p class="card-text lead">
+                                ابدأ رحلة اكتشاف مسارك المهني وتطوير نمط تعلمك الشخصي
+                            </p>
+                        </div>
+                        <div class="col-md-4 text-center">
+                            <i class="fas fa-graduation-cap fa-4x opacity-50"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Progress Overview -->
+    <div class="row mb-4">
+        <div class="col-md-4">
+            <div class="card text-center h-100">
+                <div class="card-body">
+                    <div class="stat-icon bg-primary text-white mb-3">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h5 class="card-title">اختبار أسلوب التعلم</h5>
+                    <p class="card-text text-muted">اكتشف طريقة التعلم الأنسب لك</p>
+                    <div class="progress mb-3">
+                        <div class="progress-bar bg-primary" role="progressbar" 
+                             id="learningProgress" style="width: 0%">0%</div>
+                    </div>
+                    <a href="{{ url_for('learning_quiz_page') }}" class="btn btn-primary">
+                        <span id="learningBtnText">ابدأ الاختبار</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card text-center h-100">
+                <div class="card-body">
+                    <div class="stat-icon bg-success text-white mb-3">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <h5 class="card-title">تقييم الشخصية</h5>
+                    <p class="card-text text-muted">تحليل شامل لسمات شخصيتك</p>
+                    <div class="progress mb-3">
+                        <div class="progress-bar bg-success" role="progressbar" 
+                             id="personalityProgress" style="width: 0%">0%</div>
+                    </div>
+                    <a href="{{ url_for('personality_test_page') }}" class="btn btn-success">
+                        <span id="personalityBtnText">ابدأ التقييم</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card text-center h-100">
+                <div class="card-body">
+                    <div class="stat-icon bg-warning text-white mb-3">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h5 class="card-title">تقييم الاهتمامات</h5>
+                    <p class="card-text text-muted">حدد مجالات اهتماماتك</p>
+                    <div class="progress mb-3">
+                        <div class="progress-bar bg-warning" role="progressbar" 
+                             id="interestsProgress" style="width: 0%">0%</div>
+                    </div>
+                    <a href="{{ url_for('interests_page') }}" class="btn btn-warning">
+                        <span id="interestsBtnText">ابدأ التقييم</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Results Section -->
+    <div class="row mb-4" id="resultsSection" style="display: none;">
+        <div class="col-12">
+            <div class="card">
+                <div class="card-header bg-primary text-white">
+                    <h5 class="mb-0">
+                        <i class="fas fa-chart-bar me-2"></i>
+                        ملخص نتائجك
+                    </h5>
+                </div>
+                <div class="card-body" id="resultsContent">
+                    <!-- سيتم ملؤها بـ JavaScript -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick Actions -->
+    <div class="row mb-4">
+        <div class="col-md-6">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h5 class="card-title text-info">
+                        <i class="fas fa-bullseye me-2"></i>
+                        التوصيات المهنية
+                    </h5>
+                    <p class="card-text">احصل على توصيات مهنية ذكية بناءً على تقييماتك</p>
+                    <button class="btn btn-info" id="generateRecommendationsBtn" disabled>
+                        <i class="fas fa-robot me-2"></i>
+                        إنتاج التوصيات
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h5 class="card-title text-secondary">
+                        <i class="fas fa-lightbulb me-2"></i>
+                        نصائح الدراسة
+                    </h5>
+                    <p class="card-text">نصائح مخصصة لأسلوب تعلمك لتحسين أدائك الأكاديمي</p>
+                    <a href="{{ url_for('study_tips_page') }}" class="btn btn-secondary" id="studyTipsBtn" disabled>
+                        <i class="fas fa-book me-2"></i>
+                        عرض النصائح
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Recent Activity -->
+    <div class="row">
+        <div class="col-12">
+            <div class="card">
+                <div class="card-header">
+                    <h5 class="mb-0">
+                        <i class="fas fa-history me-2"></i>
+                        النشاط الأخير
+                    </h5>
+                </div>
+                <div class="card-body" id="recentActivity">
+                    <p class="text-muted">لا توجد أنشطة حتى الآن. ابدأ بإجراء التقييمات!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    loadDashboardData();
+    setupEventListeners();
+});
+
+async function loadDashboardData() {
+    try {
+        // جلب بيانات الملف الشخصي
+        const response = await fetch('/api/auth/profile', {
+            headers: {
+                'Authorization': `Bearer ${localStorage.getItem('access_token')}`
+            }
+        });
+
+        if (response.ok) {
+            const data = await response.json();
+            updateDashboardUI(data);
+        }
+    } catch (error) {
+        console.error('Error loading dashboard data:', error);
+    }
+}
+
+function updateDashboardUI(userData) {
+    // تحديث شريط التقدم
+    const hasLearningStyle = userData.learning_style !== undefined;
+    const hasPersonality = userData.personality !== undefined;
+    const hasInterests = userData.interests !== undefined;
+
+    updateProgress('learningProgress', hasLearningStyle ? 100 : 0);
+    updateProgress('personalityProgress', hasPersonality ? 100 : 0);
+    updateProgress('interestsProgress', hasInterests ? 100 : 0);
+
+    // تحديث نصوص الأزرار
+    updateButtonText('learningBtnText', hasLearningStyle ? 'عرض النتائج' : 'ابدأ الاختبار');
+    updateButtonText('personalityBtnText', hasPersonality ? 'عرض النتائج' : 'ابدأ التقييم');
+    updateButtonText('interestsBtnText', hasInterests ? 'عرض النتائج' : 'ابدأ التقييم');
+
+    // تفعيل الأزرار إذا تم إكمال التقييمات
+    const allCompleted = hasLearningStyle && hasPersonality && hasInterests;
+
+    const generateBtn = document.getElementById('generateRecommendationsBtn');
+    const studyTipsBtn = document.getElementById('studyTipsBtn');
+
+    if (allCompleted) {
+        generateBtn.disabled = false;
+        studyTipsBtn.disabled = false;
+        studyTipsBtn.classList.remove('disabled');
+    }
+
+    // عرض النتائج إذا كانت متوفرة
+    if (hasLearningStyle || hasPersonality || hasInterests) {
+        showResultsSummary(userData);
+    }
+
+    // تحديث النشاط الأخير
+    updateRecentActivity(userData);
+}
+
+function updateProgress(elementId, percentage) {
+    const progressBar = document.getElementById(elementId);
+    if (progressBar) {
+        progressBar.style.width = percentage + '%';
+        progressBar.textContent = percentage + '%';
+
+        if (percentage === 100) {
+            progressBar.classList.add('bg-success');
+        }
+    }
+}
+
+function updateButtonText(elementId, text) {
+    const element = document.getElementById(elementId);
+    if (element) {
+        element.textContent = text;
+    }
+}
+
+function showResultsSummary(userData) {
+    const resultsSection = document.getElementById('resultsSection');
+    const resultsContent = document.getElementById('resultsContent');
+
+    if (!resultsSection || !resultsContent) return;
+
+    let summaryHTML = '<div class="row">';
+
+    // نتائج أسلوب التعلم
+    if (userData.learning_style) {
+        const dominantStyle = userData.learning_style.dominant_style;
+        const styleNames = {
+            'visual': 'البصري',
+            'auditory': 'السمعي',
+            'reading_writing': 'القراءة والكتابة',
+            'kinesthetic': 'الحسي الحركي',
+            'logical': 'المنطقي',
+            'social': 'الاجتماعي',
+            'solitary': 'الفردي'
+        };
+
+        summaryHTML += `
+            <div class="col-md-4 mb-3">
+                <div class="text-center p-3 bg-light rounded">
+                    <i class="fas fa-brain fa-2x text-primary mb-2"></i>
+                    <h6 class="text-primary">أسلوب التعلم المهيمن</h6>
+                    <h5 class="mb-0">${styleNames[dominantStyle] || dominantStyle}</h5>
+                </div>
+            </div>
+        `;
+    }
+
+    // نتائج الشخصية
+    if (userData.personality) {
+        const topTrait = getTopPersonalityTrait(userData.personality);
+        summaryHTML += `
+            <div class="col-md-4 mb-3">
+                <div class="text-center p-3 bg-light rounded">
+                    <i class="fas fa-user-circle fa-2x text-success mb-2"></i>
+                    <h6 class="text-success">السمة الشخصية البارزة</h6>
+                    <h5 class="mb-0">${topTrait}</h5>
+                </div>
+            </div>
+        `;
+    }
+
+    // نتائج الاهتمامات
+    if (userData.interests) {
+        const mainInterest = getMainInterestCategory(userData.interests);
+        summaryHTML += `
+            <div class="col-md-4 mb-3">
+                <div class="text-center p-3 bg-light rounded">
+                    <i class="fas fa-heart fa-2x text-warning mb-2"></i>
+                    <h6 class="text-warning">المجال الرئيسي للاهتمام</h6>
+                    <h5 class="mb-0">${mainInterest}</h5>
+                </div>
+            </div>
+        `;
+    }
+
+    summaryHTML += '</div>';
+    resultsContent.innerHTML = summaryHTML;
+    resultsSection.style.display = 'block';
+}
+
+function getTopPersonalityTrait(personality) {
+    const traitNames = {
+        'openness': 'الانفتاح على التجارب',
+        'conscientiousness': 'الضمير والانضباط',
+        'extraversion': 'الانبساط',
+        'agreeableness': 'المقبولية',
+        'neuroticism': 'العصابية'
+    };
+
+    let topTrait = 'غير محدد';
+    let maxScore = 0;
+
+    for (const [trait, score] of Object.entries(personality)) {
+        if (typeof score === 'number' && score > maxScore) {
+            maxScore = score;
+            topTrait = traitNames[trait] || trait;
+        }
+    }
+
+    return topTrait;
+}
+
+function getMainInterestCategory(interests) {
+    const categoryNames = {
+        'technical': 'تقنية',
+        'creative': 'إبداعية',
+        'social': 'اجتماعية',
+        'analytical': 'تحليلية'
+    };
+
+    if (interests.parsed_interests) {
+        for (const [category, items] of Object.entries(interests.parsed_interests)) {
+            if (Array.isArray(items) && items.length > 0) {
+                return categoryNames[category] || category;
+            }
+        }
+    }
+
+    return 'متنوعة';
+}
+
+function updateRecentActivity(userData) {
+    const activityElement = document.getElementById('recentActivity');
+    if (!activityElement) return;
+
+    const activities = [];
+
+    if (userData.learning_style) {
+        activities.push({
+            icon: 'brain',
+            text: 'تم إكمال اختبار أسلوب التعلم',
+            date: userData.learning_style.assessment_date,
+            color: 'primary'
+        });
+    }
+
+    if (userData.personality) {
+        activities.push({
+            icon: 'user-circle',
+            text: 'تم إكمال تقييم الشخصية',
+            date: userData.personality.assessment_date,
+            color: 'success'
+        });
+    }
+
+    if (userData.interests) {
+        activities.push({
+            icon: 'heart',
+            text: 'تم إكمال تقييم الاهتمامات',
+            date: userData.interests.assessment_date,
+            color: 'warning'
+        });
+    }
+
+    if (activities.length === 0) {
+        activityElement.innerHTML = '<p class="text-muted">لا توجد أنشطة حتى الآن. ابدأ بإجراء التقييمات!</p>';
+        return;
+    }
+
+    // ترتيب الأنشطة حسب التاريخ
+    activities.sort((a, b) => new Date(b.date) - new Date(a.date));
+
+    let activityHTML = '<div class="list-group">';
+    activities.forEach(activity => {
+        const date = new Date(activity.date).toLocaleDateString('ar-EG');
+        activityHTML += `
+            <div class="list-group-item d-flex align-items-center">
+                <div class="me-3">
+                    <i class="fas fa-${activity.icon} fa-lg text-${activity.color}"></i>
+                </div>
+                <div class="flex-grow-1">
+                    <div class="fw-bold">${activity.text}</div>
+                    <small class="text-muted">${date}</small>
+                </div>
+            </div>
+        `;
+    });
+    activityHTML += '</div>';
+
+    activityElement.innerHTML = activityHTML;
+}
+
+function setupEventListeners() {
+    // زر إنتاج التوصيات
+    const generateBtn = document.getElementById('generateRecommendationsBtn');
+    if (generateBtn) {
+        generateBtn.addEventListener('click', function() {
+            window.location.href = '/career-recommendations';
+        });
+    }
+}
+</script>
+{% endblock %}
